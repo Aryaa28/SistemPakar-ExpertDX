@@ -672,6 +672,7 @@ html, body, [class*="css"], .stApp {
   padding: 0.75rem 1.25rem !important;
   background: transparent !important;
   transition: color 0.15s, border-color 0.15s !important;
+  margin-right: 0.25rem !important;
 }
 [data-testid="stTabs"] button:hover {
   color: var(--primary) !important;
